@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  /* Tipografi Yeshtosa (unslop: warm, honest, meticulous) */
+  --font-sans: "Instrument Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Warm Light ramp — sisi pelanggan */
+  --color-bg: #f7f4ee;
+  --color-card: #fdfbf7;
+  --color-raised: #efe9df;
+  --color-ink: #1f1b16;
+  --color-ink-secondary: #5e554a;
+  --color-ink-muted: #7b7266;
+  --color-hairline: rgba(31, 27, 22, 0.08);
+  --color-hairline-strong: rgba(31, 27, 22, 0.14);
+
+  /* Neutral Graphite/Warm ramp — dashboard admin */
+  --color-admin-sidebar: #f3f1ed;
+  --color-admin-bg: #faf9f7;
+  --color-admin-card: #ffffff;
+  --color-admin-raised: #eeebe5;
+
+  /* Warna merek Yeshtosa: Merah Maroon */
+  --color-maroon: #7a1f2b;
+  --color-maroon-hover: #641722;
+  --color-maroon-ink: #6a1924;
+  --color-maroon-soft: rgba(122, 31, 43, 0.08);
+
+  /* Semantik tenang */
+  --color-positive: #166534;
+  --color-positive-soft: rgba(22, 101, 52, 0.08);
+  --color-negative: #b91c1c;
+  --color-negative-soft: rgba(185, 28, 28, 0.08);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: clip;
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid var(--color-maroon);
+      outline-offset: 2px;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
