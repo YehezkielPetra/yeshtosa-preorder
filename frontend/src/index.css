@@ -6,15 +6,20 @@
   --font-display: "Newsreader", Georgia, serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
 
-  /* Warm Light ramp — sisi pelanggan */
-  --color-bg: #f7f4ee;
+  /* Warm Light ramp — sisi pelanggan (editorial kuliner krem hangat) */
+  --color-bg: #f5f1ea;
   --color-card: #fdfbf7;
-  --color-raised: #efe9df;
+  --color-raised: #ede7dc;
+  --color-taupe: #e7e1d5;
   --color-ink: #1f1b16;
-  --color-ink-secondary: #5e554a;
-  --color-ink-muted: #7b7266;
-  --color-hairline: rgba(31, 27, 22, 0.08);
-  --color-hairline-strong: rgba(31, 27, 22, 0.14);
+  --color-ink-secondary: #595047;
+  --color-ink-muted: #786e63;
+  --color-hairline: rgba(31, 27, 22, 0.09);
+  --color-hairline-strong: rgba(31, 27, 22, 0.16);
+
+  /* Aksen garis emas hangat (editorial culinary rule, halus & tidak berkilau) */
+  --color-gold: #bfa054;
+  --color-gold-subtle: rgba(191, 160, 84, 0.45);
 
   /* Neutral Graphite/Warm ramp — dashboard admin */
   --color-admin-sidebar: #f3f1ed;
@@ -25,6 +30,7 @@
   /* Warna merek Yeshtosa: Merah Maroon */
   --color-maroon: #7a1f2b;
   --color-maroon-hover: #641722;
+  --color-maroon-deep: #5a141e;
   --color-maroon-ink: #6a1924;
   --color-maroon-soft: rgba(122, 31, 43, 0.08);
 

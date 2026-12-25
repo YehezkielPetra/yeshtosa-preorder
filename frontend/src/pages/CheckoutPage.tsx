@@ -32,6 +32,11 @@ export function CheckoutPage() {
   if (!batch || items.length === 0) {
     return (
       <div className="min-h-screen overflow-x-clip bg-[var(--color-bg)] text-[var(--color-ink)]">
+        <div className="bg-[var(--color-maroon)] text-[#fdfbf7]">
+          <div className="mx-auto flex h-9 max-w-5xl items-center justify-between px-4 text-[12px] sm:px-6">
+            <span>Pre-order Gogos Yeshtosa · Makassar (WITA) &amp; Jakarta (WIB)</span>
+          </div>
+        </div>
         <header className="border-b border-[var(--color-hairline)] bg-[var(--color-bg)]">
           <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-4 sm:px-6">
             <Link to="/" className="inline-flex min-h-11 items-center">
@@ -116,6 +121,11 @@ export function CheckoutPage() {
 
   return (
     <div className="min-h-screen overflow-x-clip bg-[var(--color-bg)] pb-16 text-[var(--color-ink)]">
+      <div className="bg-[var(--color-maroon)] text-[#fdfbf7]">
+        <div className="mx-auto flex h-9 max-w-5xl items-center justify-between px-4 text-[12px] sm:px-6">
+          <span>Pre-order Gogos Yeshtosa · {batch.locationName} ({batch.locationTimezoneLabel})</span>
+        </div>
+      </div>
       <header className="sticky top-0 z-20 border-b border-[var(--color-hairline)] bg-[var(--color-bg)]/95 backdrop-blur-[2px]">
         <div className="mx-auto flex h-16 max-w-5xl items-center justify-between gap-4 px-4 sm:px-6">
           <Link to="/" className="inline-flex min-h-11 items-center">
