@@ -425,11 +425,11 @@ export function StorefrontPage() {
                 Pre-order resmi · Makassar &amp; Jakarta
               </p>
 
-              <h1 className="mt-3 font-[var(--font-display)] text-[36px] leading-[1.08] font-normal tracking-[-0.02em] text-[var(--color-ink)] sm:text-[44px] lg:text-[48px]">
+              <h1 className="mt-3 font-display text-[36px] leading-[1.08] font-normal tracking-[-0.02em] text-[var(--color-ink)] sm:text-[44px] lg:text-[48px]">
                 Gogos Panggang Daun Pisang
               </h1>
 
-              <p className="mt-2 font-[var(--font-display)] text-[20px] leading-7 font-normal text-[var(--color-maroon)]">
+              <p className="mt-2 font-display text-[20px] leading-7 font-normal text-[var(--color-maroon)]">
                 Tiga rasa, tiga ukuran, segar per batch
               </p>
 
@@ -514,7 +514,7 @@ export function StorefrontPage() {
                 <p className="font-mono text-[12px] text-[var(--color-maroon-ink)]">
                   Resep rumahan Yeshtosa
                 </p>
-                <h2 className="mt-2 font-[var(--font-display)] text-[30px] leading-[1.14] font-normal text-[var(--color-ink)] sm:text-[36px]">
+                <h2 className="mt-2 font-display text-[30px] leading-[1.14] font-normal text-[var(--color-ink)] sm:text-[36px]">
                   Dipanggang segar di setiap batch
                 </h2>
                 <div className="my-4 h-[2px] w-14 bg-[var(--color-gold)]" aria-hidden="true" />
@@ -576,7 +576,7 @@ export function StorefrontPage() {
                 <p className="font-mono text-[12px] text-[var(--color-maroon-ink)]">
                   Tiga ukuran &amp; pilihan request
                 </p>
-                <h2 className="mt-2 font-[var(--font-display)] text-[30px] leading-[1.14] font-normal text-[var(--color-ink)] sm:text-[36px]">
+                <h2 className="mt-2 font-display text-[30px] leading-[1.14] font-normal text-[var(--color-ink)] sm:text-[36px]">
                   Atur sendiri rasa lewat Gogos Request
                 </h2>
                 <div className="my-4 h-[2px] w-14 bg-[var(--color-gold)]" aria-hidden="true" />
@@ -624,7 +624,7 @@ export function StorefrontPage() {
           className="mx-auto max-w-6xl scroll-mt-20 px-4 py-14 sm:px-6 sm:py-20 lg:px-8"
         >
           <div className="text-center">
-            <h2 className="font-[var(--font-display)] text-[32px] leading-[1.15] font-normal text-[var(--color-ink)] sm:text-[38px]">
+            <h2 className="font-display text-[32px] leading-[1.15] font-normal text-[var(--color-ink)] sm:text-[38px]">
               Menu Gogos Yeshtosa
             </h2>
             <div className="mx-auto mt-3 h-[2px] w-full bg-[var(--color-gold)]/80" />
@@ -772,7 +772,7 @@ export function StorefrontPage() {
                     {/* Isi kartu */}
                     <div className="flex flex-1 flex-col p-5">
                       <div className="border-b border-[var(--color-hairline)] pb-4 text-center">
-                        <h3 className="font-[var(--font-display)] text-[22px] leading-7 font-medium text-[var(--color-ink)]">
+                        <h3 className="font-display text-[22px] leading-7 font-medium text-[var(--color-ink)]">
                           {product.name}
                         </h3>
                         <p className="mt-1.5 text-[13px] leading-5 text-[var(--color-ink-secondary)]">
@@ -886,7 +886,7 @@ export function StorefrontPage() {
         >
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <h2 className="font-[var(--font-display)] text-[30px] leading-[1.15] font-normal text-[var(--color-ink)] sm:text-[34px]">
+              <h2 className="font-display text-[30px] leading-[1.15] font-normal text-[var(--color-ink)] sm:text-[34px]">
                 Cara Pre-Order di Yeshtosa
               </h2>
               <div className="mx-auto mt-3 h-[2px] w-16 bg-[var(--color-gold)]" />
@@ -939,7 +939,7 @@ export function StorefrontPage() {
                 <p className="font-mono text-[12px] text-[var(--color-maroon-ink)]">
                   Dua dapur aktif Yeshtosa
                 </p>
-                <h2 className="mt-2 font-[var(--font-display)] text-[30px] leading-[1.14] font-normal text-[var(--color-ink)] sm:text-[36px]">
+                <h2 className="mt-2 font-display text-[30px] leading-[1.14] font-normal text-[var(--color-ink)] sm:text-[36px]">
                   Wilayah Pre-Order Makassar &amp; Jakarta
                 </h2>
               </div>

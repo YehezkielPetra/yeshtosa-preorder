@@ -148,7 +148,7 @@ export function CheckoutPage() {
             timezoneLabel={batch.locationTimezoneLabel}
             active
           />
-          <h1 className="mt-2 font-[var(--font-display)] text-[30px] leading-[1.12] font-normal tracking-[-0.02em] text-[var(--color-ink)] sm:text-[36px]">
+          <h1 className="mt-2 font-display text-[30px] leading-[1.12] font-normal tracking-[-0.02em] text-[var(--color-ink)] sm:text-[36px]">
             Checkout pre-order
           </h1>
           <p className="mt-1.5 text-[14px] leading-5 text-[var(--color-ink-secondary)]">

@@ -7,7 +7,7 @@ export function BrandMark({ compact = false, variant = "default" }: BrandMarkPro
   if (variant === "editorial") {
     return (
       <span className="inline-flex flex-col items-center select-none">
-        <span className="font-[var(--font-display)] text-[32px] leading-none font-medium tracking-[-0.02em] text-[var(--color-maroon)] sm:text-[36px]">
+        <span className="font-display text-[32px] leading-none font-medium tracking-[-0.02em] text-[var(--color-maroon)] sm:text-[36px]">
           Yeshtosa
         </span>
         <span className="mt-1 text-[11px] leading-none tracking-[0.06em] text-[var(--color-ink-muted)]">
@@ -53,7 +53,7 @@ export function BrandMark({ compact = false, variant = "default" }: BrandMarkPro
       </svg>
       {!compact && (
         <span
-          className={`font-[var(--font-display)] text-[20px] leading-none font-medium tracking-[-0.01em] ${
+          className={`font-display text-[20px] leading-none font-medium tracking-[-0.01em] ${
             isInverse ? "text-[#fdfbf7]" : "text-[var(--color-ink)]"
           }`}
         >
